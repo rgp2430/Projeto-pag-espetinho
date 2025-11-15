@@ -1,0 +1,62 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+body {
+     font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-style: italic;
+    background-color: black;
+    color: white;
+    margin: 50px;
+}
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-family: "Josefin Sans", sans-serif;
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.container-esquerda {
+    width: 45%;
+    float: left;
+    padding-right: 20px;
+}
+
+.container-direita {
+    width: 50%;
+    float: right;
+    padding-left: 20px;
+}
+.container-direita img {
+    max-width: 100%;
+    height: auto;
+}
+
+.botao a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.contato p {
+    font-size: 14px;
+    color: #ccc;
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #ccc;
+}
